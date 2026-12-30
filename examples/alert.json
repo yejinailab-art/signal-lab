@@ -1,0 +1,8 @@
+{
+  "id": "{{ALERT_ID}}",
+  "time": "{{ALERT_TIME_ISO_8601_WITH_ZONE}}",
+  "symbol": "DEMO",
+  "side": "buy",
+  "qty": "1",
+  "price": "{{CLOSE_PRICE}}"
+}
